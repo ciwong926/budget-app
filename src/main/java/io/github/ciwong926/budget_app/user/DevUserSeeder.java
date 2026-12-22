@@ -11,7 +11,7 @@ public class DevUserSeeder implements CommandLineRunner {
 
     private final UserRepository userRepository;
 
-    // Spring injects the UserRepository
+    // Constructor for DevUserSeeder; Spring injects the UserRepository
     public DevUserSeeder(UserRepository userRepository) {
         this.userRepository = userRepository;
     }
